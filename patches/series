@@ -1,0 +1,2 @@
+# <project path> <patch file in patches/>
+system/memory/libmeminfo system_memory_libmeminfo-guard-missing-gpu-mem-map.patch
